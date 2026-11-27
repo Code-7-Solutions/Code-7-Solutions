@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://code-7-solutions.vercel.app/sitemap.xml

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Analysis &amp; MVP Planning for Startups | Code 7 Solutions</title>
+<meta name="description" content="Code 7 Solutions helps founders and software teams turn ideas into clear requirements, MVP scope and developer-ready plans. Book a free 20-minute call.">
+<meta name="theme-color" content="#171717">
+<link rel="canonical" href="https://code-7-solutions.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Code 7 Solutions">
+<meta property="og:title" content="Business Analysis &amp; MVP Planning for Startups | Code 7 Solutions">
+<meta property="og:description" content="Clear requirements before you build. Business analysis and MVP planning for startups and software teams.">
+<meta property="og:url" content="https://code-7-solutions.vercel.app/">
+<meta property="og:image" content="https://code-7-solutions.vercel.app/assets/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Code 7 Solutions: clear requirements before you build">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Business Analysis &amp; MVP Planning for Startups | Code 7 Solutions">
+<meta name="twitter:description" content="Clear requirements before you build. Business analysis and MVP planning for startups and software teams.">
+<meta name="twitter:image" content="https://code-7-solutions.vercel.app/assets/og-image.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Code 7 Solutions","url":"https://code-7-solutions.vercel.app/","logo":"https://code-7-solutions.vercel.app/assets/logo-96.png","image":"https://code-7-solutions.vercel.app/assets/og-image.png","email":"code7solutions.business@gmail.com","description":"Business analysis, MVP planning, requirements documentation and process improvement for startups and software teams.","areaServed":"India","founder":{"@type":"Person","name":"Sankalp Singh Ranaut"},"sameAs":["https://www.linkedin.com/company/code-7-solutions","https://www.instagram.com/code7solutions"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Discovery & Clarity Workshop"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"MVP Blueprint"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Monthly Business Analysis Support"}}]}
+</script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<style>
+:root{--y:#FFC928;--k:#171717;--w:#fff;--g:#F4F4F4;--m:#595959;--d:#262626;--max:1440px;--line:#d9d9d9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--k);background:var(--w);line-height:1.65;font-size:1.125rem;font-weight:500}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px;box-shadow:0 0 0 5px var(--k)}
+.in-w{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,5vw,72px)}
+section{padding:112px 0}
+h2{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:700;line-height:1.08;letter-spacing:-.035em}
+h3{font-weight:700;letter-spacing:-.02em;line-height:1.25}
+.head{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.head p{font-size:1.1rem;max-width:44ch;justify-self:end}
+.btn{display:inline-block;padding:16px 30px;font:600 1rem Manrope,sans-serif;text-decoration:none;border:1px solid var(--k);background:var(--k);color:var(--w);cursor:pointer;transition:background .15s,color .15s}
+.btn:hover{background:var(--y);color:var(--k)}
+.tlink{display:inline-block;font-weight:600;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px;transition:color .15s,border-color .15s}
+.tlink:hover{color:var(--y);border-color:var(--y)}
+.tlink.dk:hover{color:var(--k);border-color:var(--y);background:var(--y)}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:var(--k);color:var(--w)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.02em;font-size:1rem}
+.brand img{width:40px;height:40px}
+nav ul{display:flex;gap:36px;list-style:none;align-items:center}
+nav a{text-decoration:none;font-size:.95rem;font-weight:500}
+nav a:not(.tlink):hover{color:var(--y)}
+nav .tlink{font-size:.95rem;border-width:1px}
+.burger{display:none;background:none;color:var(--w);border:1px solid #666;padding:8px 14px;font:600 .9rem Manrope,sans-serif;cursor:pointer}
+/* hero */
+.hero{border-bottom:1px solid var(--k)}
+.hero .cells{display:grid;grid-template-columns:1.45fr 1fr;border-bottom:1px solid var(--k);max-width:var(--max);margin:0 auto}
+.hl{padding:96px clamp(20px,5vw,72px) 88px}
+.hl h1{font-size:clamp(2.7rem,6.6vw,6.2rem);font-weight:500;line-height:1.02;letter-spacing:-.045em;max-width:12ch}
+.hr{border-left:1px solid var(--k);padding:96px clamp(20px,4vw,56px) 80px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.hr p{font-size:1.35rem;line-height:1.45;letter-spacing:-.01em}
+.hr .act{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.hr small{font-size:.8rem;font-weight:500;color:var(--m)}
+.art{position:relative;height:clamp(240px,31vw,440px);overflow:hidden;background:var(--w)}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+/* services */
+.gray{background:var(--g)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;background:var(--w);border:1px solid var(--line)}
+.cell{padding:34px 30px 38px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cell:nth-child(3n){border-right:0}
+.cell:nth-last-child(-n+3){border-bottom:0}
+.cell svg{width:34px;height:34px;margin-bottom:34px}
+.cell h3{font-size:1.45rem;margin-bottom:8px}
+.cell p{color:#555;font-size:1rem;font-weight:500;max-width:34ch}
+.fine{font-size:.78rem;font-weight:500;color:var(--m);margin-top:10px}
+/* problems */
+.dark{background:var(--d);color:var(--w)}
+.pr{margin-top:56px;border-top:1px solid #555}
+.pr .row{display:grid;grid-template-columns:1fr 70px 1fr;gap:14px;align-items:center;padding:28px 0;border-bottom:1px solid #555}
+.pr .p{font-size:1.45rem;font-weight:700;letter-spacing:-.02em}
+.pr .arr{height:2px;background:var(--y);position:relative}
+.pr .arr::after{content:"";position:absolute;right:0;top:-5px;border-left:10px solid var(--y);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.pr .s{color:var(--y);font-weight:700}
+.pr .s small{display:block;color:#b5b5b5;font-weight:500;font-size:.9rem}
+/* process */
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:72px}
+.tile{width:74px;height:74px;border-radius:0 22px 22px 22px;display:grid;place-items:center;font-size:1.3rem;font-weight:700;background:var(--y)}
+.st:nth-child(even) .tile{background:#e6e6e6}
+.st h3{font-size:1.45rem;margin:38px 0 10px}
+.st p{color:#555;font-size:1rem;font-weight:500;max-width:28ch}
+.js .st{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.js .proc.in .st{opacity:1;transform:none}
+.js .proc.in .st:nth-child(2){transition-delay:.2s}.js .proc.in .st:nth-child(3){transition-delay:.4s}.js .proc.in .st:nth-child(4){transition-delay:.6s}
+/* cases */
+.cs{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;background:var(--w);border:1px solid var(--line)}
+.cs article{padding:34px 30px 38px;border-right:1px solid var(--line)}
+.cs article:last-child{border-right:0}
+.tagd{display:inline-block;background:var(--y);font-size:.75rem;font-weight:700;padding:3px 10px;margin-bottom:20px}
+.cs h3{font-size:1.4rem;margin-bottom:12px}
+.cs dt{font-weight:700;margin-top:14px;font-size:.95rem}
+.cs dd{color:#555;font-size:.97rem;font-weight:500}
+/* about */
+.ab{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:start}
+.ab p{color:#444;margin-top:20px;max-width:52ch}
+.vals{list-style:none;border-top:1px solid var(--k)}
+.vals li{padding:22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:150px 1fr;gap:20px}
+.vals b{font-weight:800}
+.vals span{color:#555;font-size:1rem;font-weight:500}
+/* contact */
+.cta-s{background:var(--k);color:var(--w)}
+.cta-s .cols{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.cta-s p{color:#bbb;margin-top:22px;max-width:46ch}
+.cta-s a.mail{color:var(--y);font-weight:700}
+form{display:grid;gap:18px}
+label{font-weight:600;font-size:.88rem;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;font-weight:500;padding:14px 16px;border:1px solid #666;background:transparent;color:var(--w);border-radius:0}
+select option{color:#000}
+input::placeholder,textarea::placeholder{color:#888}
+textarea{min-height:120px;resize:vertical}
+form .btn{background:var(--y);border-color:var(--y);color:var(--k)}
+form .btn:hover{background:var(--w);border-color:var(--w)}
+#st{font-size:.88rem;color:#bbb;min-height:1.4em;margin:0}
+footer{background:var(--d);color:#b5b5b5;padding:34px 0;font-size:.85rem;font-weight:500;border-top:1px solid #444}
+footer .in-w{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;align-items:center}
+footer .brand{color:var(--w)}
+footer ul{display:flex;gap:26px;list-style:none}
+footer a{text-decoration:none}footer a:hover{color:var(--y)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:960px){
+ section{padding:76px 0}
+ .burger{display:block}
+ nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--k);flex-direction:column;align-items:stretch;gap:0;padding:6px clamp(20px,5vw,72px) 22px;border-top:1px solid #444}
+ nav ul.open{display:flex}
+ nav li a:not(.tlink){display:block;padding:14px 0;border-bottom:1px solid #333}
+ nav li:last-child{padding-top:18px}
+ .hero .cells,.head,.ab,.cta-s .cols{grid-template-columns:1fr}
+ .head{gap:18px;align-items:start}.head p{justify-self:start}
+ .hl{padding:56px clamp(20px,5vw,72px) 44px}
+ .hr{border-left:0;border-top:1px solid var(--k);padding:36px clamp(20px,5vw,72px) 44px}
+ .grid,.cs{grid-template-columns:1fr}
+ .cell,.cell:nth-child(3n),.cell:nth-last-child(-n+3){border-right:0;border-bottom:1px solid var(--line)}
+ .cell:last-child{border-bottom:0}
+ .cs article{border-right:0;border-bottom:1px solid var(--line)}.cs article:last-child{border-bottom:0}
+ .pr .row{grid-template-columns:1fr;gap:10px}
+ .pr .arr{width:2px;height:26px}.pr .arr::after{right:-5px;top:auto;bottom:-1px;border:6px solid transparent;border-top:10px solid var(--y);border-bottom:0}
+ .proc{grid-template-columns:1fr 1fr;gap:44px 24px;margin-top:48px}
+ .st h3{margin-top:24px}
+ .ab,.cta-s .cols{gap:40px}
+ .vals li{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:520px){.proc{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv,.js .st{opacity:1!important;transform:none!important}}
+
+.skip{position:absolute;left:-9999px;top:8px;background:var(--y);color:var(--k);padding:12px 18px;font-weight:700;z-index:100}
+.skip:focus{left:8px}
+main:focus{outline:none}
+.callout{margin-top:32px;background:var(--w);border:1px solid var(--k);padding:26px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.callout p{font-size:1.35rem;font-weight:700;letter-spacing:-.02em}
+.pk{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border:1px solid var(--line);background:var(--w)}
+.pk article{padding:36px 30px 34px;border-right:1px solid var(--line);display:flex;flex-direction:column}
+.pk article:last-child{border-right:0}
+.pk article.hot{border-top:4px solid var(--y);padding-top:32px}
+.pk h3{font-size:1.45rem}
+.pk .pr1{font-size:2.4rem;font-weight:800;letter-spacing:-.03em;margin:10px 0 2px;line-height:1.1}
+.pk .pr1 small{font-size:.95rem;font-weight:600;letter-spacing:0}
+.pk .meta{color:var(--m);font-size:.9rem;margin-bottom:16px}
+.pk .for{font-size:1rem;margin-bottom:18px}
+.pk h4{font-size:.85rem;font-weight:800;margin:16px 0 6px}
+.pk ul{list-style:none;font-size:.95rem}
+.pk li{padding:4px 0 4px 20px;position:relative}
+.pk .in li::before{content:"";position:absolute;left:0;top:14px;width:10px;height:3px;background:var(--y)}
+.pk .out li{color:var(--m)}
+.pk .out li::before{content:"";position:absolute;left:1px;top:14px;width:9px;height:2px;background:#aaa}
+.pk .push{margin-top:auto;padding-top:24px}
+.pk .push .btn{display:block}
+.nope{margin-top:32px;display:grid;grid-template-columns:1fr 2fr;gap:24px;border:1px solid var(--k);padding:26px 30px;background:var(--w)}
+.nope h3{font-size:1.2rem}
+.nope ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;font-size:1rem}
+.nope li::before{content:"\00d7";font-weight:800;margin-right:10px}
+.fnd{display:grid;grid-template-columns:340px 1fr;gap:72px;align-items:start}
+.pic{aspect-ratio:1;background:var(--y);display:grid;place-items:center;font-size:7rem;font-weight:800;letter-spacing:-.05em;border-radius:0 40px 40px 40px}
+.pic img{width:100%;height:100%;object-fit:cover;border-radius:0 40px 40px 40px}
+.fnd h3{font-size:1.9rem;margin-top:22px}
+.role{color:var(--m);font-weight:600}
+.fnd p{margin-top:18px;max-width:58ch;color:#444}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips li{border:1px solid var(--k);padding:4px 14px;font-size:.88rem;font-weight:600}
+.links{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px}
+.faq{margin-top:48px;max-width:860px;border-top:1px solid var(--k)}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}
+.faq summary{font-size:1.2rem;font-weight:700;letter-spacing:-.015em;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.6rem;font-weight:500;line-height:1}
+.faq details[open] summary::after{content:"\2013"}
+.faq p{margin-top:12px;color:#444;max-width:70ch;font-size:1rem}
+.anch{list-style:none;margin-top:30px;border-top:1px solid #555;max-width:460px}
+.anch li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #555;font-size:.98rem}
+.anch b{color:var(--y);font-weight:700;white-space:nowrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.opt{font-weight:500;color:#999}
+.consent{font-size:.82rem;color:#bbb}
+.consent a{color:var(--y)}
+.sample{margin-top:28px}
+footer .sep{display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:960px){
+ .pk,.nope,.fnd{grid-template-columns:1fr}
+ .pk article{border-right:0;border-bottom:1px solid var(--line)}.pk article:last-child{border-bottom:0}
+ .fnd{gap:36px}.pic{max-width:260px;font-size:5rem}
+}
+@media(max-width:560px){.two,.nope ul{grid-template-columns:1fr}}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#ff8f7e}
+</style>
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<header>
+ <div class="in-w nav">
+  <a class="brand" href="#home" aria-label="Code 7 Solutions, home"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAWfmNhQlgAABZ+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFlhqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOmNhZTg5YjRkLWY0YTYtNDA2OS05Yjk5LWZhNTNlNDFiMTcyMgAAAAOTanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuGp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNoyiwGII6D2QB5S/40wEmMCAAAAGxjYm9yo2lkYzpmb3JtYXRpaW1hZ2UvcG5namluc3RhbmNlSUR4LHhtcDppaWQ6ZTQxYTA1ZmMtYjY0OS00MmRiLThiY2QtYjQ4Nzc5ZTkzMzJhbHJlbGF0aW9uc2hpcGhwYXJlbnRPZgAAAeJqdW1iAAAAQWp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuYWN0aW9ucy52MgAAAAAYYzJzaNc5J1qpswa7kbT6ZaiLIRAAAAGZY2JvcqJnYWN0aW9uc4KiZmFjdGlvbmtjMnBhLm9wZW5lZGpwYXJhbWV0ZXJzoWtpbmdyZWRpZW50c4GiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYIPI/aXKgo0J87hicKbYFhN0dN5MhmlNR7MlU/K5yMVDQpGZhY3Rpb254HWNvbS5hbnRocm9waWMuY2xhdWRlLnByb3ZpZGVkanBhcmFtZXRlcnOheB9jb20uYW50aHJvcGljLm9yaWdpbi1jb25maWRlbmNlZ3Vua25vd25rZGVzY3JpcHRpb254ZkNsYXVkZSBwcm92aWRlZCB0aGlzIGZpbGUgYXQgdGhlIHJlcXVlc3Qgb2YgYSB1c2VyIGFuZCBtYXkgaGF2ZSBjcmVhdGVkIG9yIG1vZGlmaWVkIHRoZSBmaWxlIGNvbnRlbnRzLm1zb2Z0d2FyZUFnZW50oWRuYW1lZkNsYXVkZXJhbGxBY3Rpb25zSW5jbHVkZWT1AAAAyGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2iKOHTq2B3oOfHqGsMVRF96AAAAgGNib3KlY2FsZ2ZzaGEyNTZjcGFkTQAAAAAAAAAAAAAAAABkaGFzaFgg52Zr/O6FgI91U+abttAmYJ9gtp3bvdLc1WuC5+qzdJRkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQYIWZsZW5ndGgZFooAAAI+anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAg9jYm9ypWNhbGdmc2hhMjU2aXNpZ25hdHVyZXhNc2VsZiNqdW1iZj0vYzJwYS91cm46YzJwYTpjYWU4OWI0ZC1mNGE2LTQwNjktOWI5OS1mYTUzZTQxYjE3MjIvYzJwYS5zaWduYXR1cmVqaW5zdGFuY2VJRHgseG1wOmlpZDpjMjMwMjIwYy00NWYzLTQ1NzEtYjljMC03YzQ0ZGRiYmQ0MzZyY3JlYXRlZF9hc3NlcnRpb25zg6JjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8j9pcqCjQnzuGJwptgWE3R03kyGaU1HsyVT8rnIxUNCiY3VybHgqc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5hY3Rpb25zLnYyZGhhc2hYIKokMgT+IuQdmc/eZjWyfGguHdSJ129WCO+9/jQSDvEuomN1cmx4KXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaGFzaC5kYXRhZGhhc2hYIH81TZY6/F4sY9WEZ62EJ4ZV8eqq7pz41xOh2/wINfZ/dGNsYWltX2dlbmVyYXRvcl9pbmZvo2RuYW1lb0FudGhyb3BpYyBGaWxlc2d2ZXJzaW9uZTEuMC4wa3NwZWNWZXJzaW9uZTIuNC4wAAAQOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAQCGNib3LShFkCEqIBJhghWQIKMIICBjCCAY2gAwIBAgIUQOWgCu7COdC+uIP6BkIFPWdVEwAwCgYIKoZIzj0EAwMwSTEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxLjAsBgNVBAMTJUFudGhyb3BpYyBDb250ZW50IENyZWRlbnRpYWxzIFJvb3QgQ0EwHhcNMjYwODA3MTg0MzU2WhcNMjgwODA2MTk0MzU2WjBEMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEpMCcGA1UEAxMgQW50aHJvcGljIENsYXVkZSBDb250ZW50IFNpZ25pbmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASYegpry1AYBRTVNL1CpTlbROnY3dey+UrsF9C3phYrATN3ZHf93Mo8RQN0KOUuOn19P4oWNFWe5n2/She9N7eTo1gwVjAOBgNVHQ8BAf8EBAMCB4AwFQYDVR0lBA4wDAYKKwYBBAGD6F4CATAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFM5R4gSBTmRbI/jjxM+aPpzB11zCMAoGCCqGSM49BAMDA2cAMGQCMDFzHRSeAXrSy1WOzkbhPZ6Km2wGTmZ/2gK18k8BQGXyqz88Rdrz6CTX9flAnYNVxgIwcF9c3fVhqmJKpi+UhasNUMko69cyX6STPfta3Q8EjyzDjzoyrol46FP6VFHhvUcJoWNwYWRZDZ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2WED3xxqjWdWT/k3VfM6pab23L9OLssdDEEwJwJKk7ukutLkZUJUCUnP23K77yQS5/gbRCkJWudgVkEuMFX0PBc7g13L1eAAADElJREFUeNrtm3uQVNWdx7+/c+6ju+/t7mEaGIZxEEO0WBMTpXDdVXyxFQEBxwclUqyJC4a4mtratbasWBqTqjwqlaRSxhjj5o0SEDOirgmoiIqK5SMIIT7YKDjBBQbm3Y97+/a95/zyRw+vmWEGksHhcU/NXz2nu8/5nN/5/b6/3+828ZbTEY/DDxEjiAHFgGJAMaAYUAwoBhQDikcMKAYUA4oBxYBiQDGgGFA8YkAxoBhQDCgGFAM6GYYxjJ+l1LE5Qwk6GQARZFYck62UNPSJDIgZZFJnR3T73R1hyERgHs4lfvf2UQ0NBleY6AQFBJBA0eelTxaPxRLvvDnbcDo4wIkKqNdTENwUlYPhtyBDAHwiX7H9I1KIFIYd0MjBicN8DOjkB0Q0wgswhncz1b+jVQmD/1frkwIQA5WQmYfNQwuCZjSMlY3jDYQ8UqZkDMtOEHJdrXxjef1RnbbSMDO0orn4/aV5KaAOfa8Q0ApfuMrNjJdRhzbkCW1BDMuiKVPso/9+uu2ujoHyFigN26RFVzvwWdBJ4IMYusQM0BEoFwIiBZml59aUXtsSiH7mIyUihZnTkpPOtlWPlvIkAAQIcXRfLIh+tLIwYKjSDAC3Xu+eomFea4gUvbcleGZDmahvnUQKaI1PTTKnT0tycSTNZ+QAMWDTA48WooilGFj7fPE618iIY1Rj+ruumDrGuoMZZKJjR7R8dUkIMB9yxYigNdKOmD/TUQX9Maynj/EODUi6hGNaw1OMWvnzn3d09ujD6cbF17jjzrHRqZD4OAMYw+MhADHwuzVeUOEhghGD/9Y8gBlkoHmtV5eTVXvpc7+YkasRv32kwGU+4Pj57z61oT7BtmjOpUkaDJBEoUdv2xFdOzuly1z1poYEM5SGFL2rVxqGBBEiBQKEOICymhn0zjw0rvdZ69qf1hmSBsLHAIIQ5bKONARBawgBwyClEKkBfNbBBAxBoN5rywylmaoxQcKQpBQr1btgZuyXV1pDJGnVai9f1NmsgBrEghj1Y+SEiSaKjBTBJvgagpAgFDUiwAAcAU9DAa5AyPAZZpUvQQImoaihAAMg9K5CMfq4Wz1QGsaAFBDQbWp0vYGMQFHDEQjY69apFCErUOLe0ML72POBkBOVtNKwLSqXOWETEoQIcAgee3mdcgmuQIlhApIQcO/RMZCg+jGy/4oG8EFhxOwxGdj258q3H+xZv7GcStD8Wc5/L8paCSoX+Ts/6Hj4dyXP5+kXJL5+W81Zk81//Y+2d7eFRU+nHdE0PXX7ooyhMfu2ve1dyitzJcK3vpxdeENG5bUcNGyygOfpZY8XExnR3abO/4x90cXJjW+WN79dydXJnk6Vq5Fz5jrr13mjMuKcKfaelui1LUHTLEd5LC1atbrkJqm7oN/+IJz6WdsEpMCMK52XXvQ/aAlzY2Rnu5ow3viXK52fPdh92jhj1kyHPf3RzuiP/1eZ0+QGgT6iKKaZyaZdO8LpN7XuaFVTP2115/Xd93U/t8F/aln9Df+59/cv+VMmW5MmyBWrSy+8UX6zuf697eGmrZW5lyV37I6+9uPuZzb4q+4d8+rmwDBwzRVOVOG60ZI0D57rKw3piGfXFs+eZF4yy8lvD194K3jvncrLb5a/uDDj2ASBlU8U1z/vRQrdBSaTKiHvaVckAYAEdu6N/v36DDPaewpN17jvv1XevDV854/B23+u3LwwYwlEwK9XFDa+6qcd8dSL/oVTE5mc9ANu61Ik6Uh1kNaAQ/cvy+9oVffeMerNZ07b+lTDnTdnGhvNZcvyv3/JX3ytu3FNw9rm+pXfG9Parr7/s55RGZFxxf/+T93m5xvvuSX76uZg6ZOlXI04d7L90I/HLr9v7OcuTcFjKYb2o2lXtOyMgk6VGSubrnVfec2/fobjpEj5jDLPn+Nu2xH1FLRtARpEMM0DG7NMqoRcjTDaZ61BhI1bghvnuBZB+Wxo3DjX2fSnim3RvCtSq9aUyCIApkFHIRSJgBB/eLciCAtnO1GXYo1v35V7aMW4vd1aCnx+rhNFCFujpsuTCZte/1Ol6DGAng4VlfTn57pC4NXNQSpJGzaVExM/dD7d8v4HIRI0eK4vBbikL78wkXLEL1cWlj1WbG8JIWhUWnCZpYTSYIG0Q21dav+W9nuNqt/db6RCwJDUU9RE5KaIKywluMJ2gmwLf9kVTT3bqsvJP7zsj8qIUB2NUGQGJEZlBAideT36TAset7aE3keRKaA0PmpVRkbAxJ4PQ6VQmxX5omZG1hWokXs7y8yozVIlxOnjja8syULxuJxENHRNhxiGpHnXuGGPfuvtoHlNCQw/4GRaqDJXD6/gccYVYchK9wY4ACpig4jokHCpNDsJ8nwOIzYtUhFIAgrlANm06OjWs2akHlyal4adtOlwokYcztQXzHK0xuJ7Ol5Z7z+5unjuvN3nz915yQWJhEV3/KBrzeOFNzaWF93TEUb8b01OwiZm3vJ+uO7p0i3f6GDGgllOOeDTxsovLUwvmZdO2oAaQjdpDaRo3cv+O5sCMycvmJYUhDMazVXrPNgkHZI5sW69X+OKcaOlaZJMUeN4o71LaZ/tOsPL62KJExkRKa6aqtJI2HTmRPPRZzzKCOmQqBGPrfUmNhgZR4QRk0mzL009/FTxoKB4JEpaEud10wznjsXBd3+Rv3jBbgBJmx74au1F01O//GZu8T0dV96ytzr5ywvS865O331/T9Hjz163q2rbP7yz9pKpib2dak+Hok+2ALj/ztpbv5SNOoeoe+kQkz5hNq8pbe9QbTujhjpjxszU6tWlXzycr2sw8l2qXOYbF6RfeM5b93r5wz3qtHp50T8mf/hQvnGStW1rcMW0JAxiRtIm1rAMBBW++PJk62PFpcvyuXFG1x4lJT53RWr5yoJlERf1hLPMyWdYbV2KDeKBjfrgH/VK9HTrpzeU589zUWa41PJu5bUtgWnQZecnchMN5DXSor0lWve6XyzxP51rf+o8GwGvfcFv71ZEyLpiyj9YdWda3KmeWOf5AWsGM/75M/YnzzIP6I4BjoVAgAYSBE+37IhqsqKm3kCZ4VDQpna1qawrahsNVBgB72lXkYKToJpGo9Sq9rSphnHSzkn4DAJChkXQgGKYhCSVdqu9XSqXFZkGAz6jwjAI1ZakBPtMGfFIc2HmhcmamkOEYl9A+R79qydK8+aktA8GOymRtIgBz9d+wFKSUpy0KZUURAgqXCxpImTSoiqLtUY50F6ZpaSsK0T1aQZGELFt0CBKv6ugq0FHa5aCbJuU4qDCRKQ1WyZZJkW9r0AQWSZApDUHAVsWmQZVQg4jJiICSKD6aQRohtZsW2QaFEZcqTAJqibJB8tCstC82rupyRlUSSu4rpjYIDe8Xq76C617a1dCHCTM93UaiHrTX6UOUrP7ZkZqn8u3aNfO6CcrC/0vOu2Lm3fclKmtlXqfI68ufb/P4n3vPPAKH5K79ekR9c+6+s/pH5pOr5dpR/RR/EZ/p9002xm2di8BEZCTd9/Vvv3/o8PNuuAca8miLCKMcJ+ZMHQ2D0AVGUdWWj7CxL3rveCBRwrV69Yn2ZESYYT/ujHDjDCvDTkyhPZv9sjqQcNXZYwUZEas+E2hK6+l7FtaFQJhhMZxcu70FDxtGiPfR/24S65SIuzRD1S9Dw/UUAO+cJWbGiNVeDzSObaAIgVyxdMvels/DIUYoDCmNBIWLbraHdnO14gBEgQovm/5wI0dKcCMKy9JnjHZUj4LcYoBUhrk0Oa3guffGKCxc1DnKz3CD0iNmAUxyKT7HylUK7D9zUdrnHOmedmFCS6NcOdrBABphkzQ7u3ho896VV8zQFwFlsxLy/TId75GApAGUvSrx4uFkq76mr7uWWFURtwwK4USS3GKAWKGNOG3q582F2mfr+mvs+bPdEZPMFXARKcYIKVBrnj8We8vu6P+0b06QQgsuc5FyDi+6WB4n+7Yr48R8k8eLRgGSeprIFJSpHjaefZ559n6uL9fww9IKciMWPN06ZVNAYBoAPXIAG6dn4ZJmvn4f8h2mAGRACJOu+K+r9QaxsBtZdPAVZelcHxH98MUzIZJASFJqJbB6TATCvo414fH0AeBoD3WJR48iSWcsoCqRUWcJCP+KUIMKAYUA4oBxYBiQDGgGFA8YkAxoBhQDCgGFAOKAcWA4hEDigHFgGJAMaATY/wVhqTKIUkcM5sAAAAASUVORK5CYII=" alt="" width="40" height="40">CODE 7 SOLUTIONS</a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav aria-label="Main"><ul id="menu">
+   <li><a href="#services">Services</a></li><li><a href="#process">Our process</a></li><li><a href="#work">Case studies</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+   <li><a class="tlink" href="#contact">Let's talk &rarr;</a></li>
+  </ul></nav>
+ </div>
+</header>
+
+<main id="home" tabindex="-1">
+<div class="hero">
+ <div class="cells">
+  <div class="hl"><h1>Clear requirements before you build.</h1></div>
+  <div class="hr">
+   <p>Business analysis and MVP planning for startups and software teams.</p>
+   <div>
+    <div class="act"><a class="btn" href="#contact">Book a free call</a><a class="tlink" href="#services">Explore our services &rarr;</a></div>
+    <small style="display:block;margin-top:22px">You'll be talking directly with the founder, <a href="#founder">Sankalp</a>. Remote delivery across India.</small>
+   </div>
+  </div>
+ </div>
+ <div class="art" aria-hidden="true"><svg id="art" viewBox="0 0 1440 440" preserveAspectRatio="xMidYMid slice"></svg></div>
+</div>
+
+<section id="services" class="gray">
+ <div class="in-w">
+  <div class="head rv"><h2>What we do</h2><p>Business analysis and product planning that give your developers a clear brief before development spend begins.</p></div>
+  <div class="grid rv"><div class="cell"><svg viewBox="0 0 34 34" fill="none" stroke="#171717" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="15" r="9"/><path d="M22 22l9 9M11 15l3 3 6-6"/></svg><h3>Business Analysis</h3><p>Requirements gathering, stakeholder analysis and gap analysis.</p></div><div class="cell"><svg viewBox="0 0 34 34" fill="none" stroke="#171717" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="11" height="11" rx="1.5"/><rect x="19" y="4" width="11" height="11" rx="1.5"/><rect x="4" y="19" width="11" height="11" rx="1.5"/><path d="M19 25h11M24.5 19.5v11"/></svg><h3>MVP Planning</h3><p>Feature prioritisation, MVP scope and product roadmaps.</p></div><div class="cell"><svg viewBox="0 0 34 34" fill="none" stroke="#171717" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="17" r="3"/><circle cx="28" cy="7" r="3"/><circle cx="28" cy="27" r="3"/><path d="M9 16l16-8M9 18l16 8"/></svg><h3>Process Improvement</h3><p>AS-IS and TO-BE workflows, bottleneck analysis and recommendations.</p></div><div class="cell"><svg viewBox="0 0 34 34" fill="none" stroke="#171717" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h13l6 6v22H8z"/><path d="M21 3v6h6M13 16h9M13 21h9M13 26h6"/></svg><h3>Requirements Documentation</h3><p>User stories, acceptance criteria and specifications developers can build from.</p></div><div class="cell"><svg viewBox="0 0 34 34" fill="none" stroke="#171717" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="5"/><circle cx="25" cy="13" r="4"/><path d="M2 28c0-5 4-9 9-9s9 4 9 9M22 20c5 0 9 3 10 8"/></svg><h3>Developer Coordination</h3><p>Clarifying requirements for your developers and managing change requests. We coordinate; we don't write the code.</p></div><div class="cell"><svg viewBox="0 0 34 34" fill="none" stroke="#171717" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 6H8a2 2 0 0 0-2 2v21a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3M12 3h10v6H12zM11 21l4 4 8-9"/></svg><h3>Project Review</h3><p>A review of requirement gaps, scope conflicts and unresolved decisions in a stalled project.</p></div></div>
+  <div class="callout rv"><p>Not sure which fits? Book a free 20-minute call.</p><a class="btn" href="#contact">Book a free call</a></div>
+ </div>
+</section>
+
+<section id="problems" class="dark">
+ <div class="in-w">
+  <div class="head rv"><h2>Every business has problems. We help you find the right solutions.</h2></div>
+  <div class="pr rv">
+   <div class="row"><div class="p">Unclear business requirements</div><div class="arr" aria-hidden="true"></div><div class="s">Requirements analysis<small>Written, prioritised and testable.</small></div></div>
+   <div class="row"><div class="p">Confusing product ideas</div><div class="arr" aria-hidden="true"></div><div class="s">MVP planning<small>A clear first version and what waits.</small></div></div>
+   <div class="row"><div class="p">Inefficient business processes</div><div class="arr" aria-hidden="true"></div><div class="s">Process improvement<small>Current state mapped, future state proposed.</small></div></div>
+   <div class="row"><div class="p">Miscommunication between business and developers</div><div class="arr" aria-hidden="true"></div><div class="s">Business analysis and coordination<small>One shared, documented understanding.</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="process">
+ <div class="in-w">
+  <div class="head rv"><h2>Our process</h2><p>Four stages from unclear problem to a plan your developers can build from.</p></div>
+  <div class="proc" id="proc">
+   <div class="st"><div class="tile">01</div><h3>Understand</h3><p>Identify the business problem, goals and expectations.</p></div>
+   <div class="st"><div class="tile">02</div><h3>Analyze</h3><p>Study workflows, requirements and business challenges.</p></div>
+   <div class="st"><div class="tile">03</div><h3>Define</h3><p>Create clear scope, requirements and practical recommendations.</p></div>
+   <div class="st"><div class="tile">04</div><h3>Hand over</h3><p>Walk your developers through the outputs, then support their questions and change control for the agreed period.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="work" class="gray">
+ <div class="in-w">
+  <div class="head rv"><h2>Selected case studies</h2><p>Demonstration projects that show how we think. Real client work will be added with permission.</p></div>
+  <div class="cs rv">
+   <article><span class="tagd">Demonstration project</span><h3>MVP Planning for a Food Delivery App</h3><dl>
+    <dt>Business problem</dt><dd>A founder wants to launch but cannot decide which features belong in version one.</dd>
+    <dt>Analysis performed</dt><dd>User roles, core ordering workflow and feature prioritisation.</dd>
+    <dt>Deliverables</dt><dd>MVP scope, prioritised backlog, user stories and wireframes.</dd>
+    <dt>Expected business value</dt><dd>A smaller first release that developers can estimate.</dd></dl></article>
+   <article><span class="tagd">Demonstration project</span><h3>Process Improvement for a Retail Business</h3><dl>
+    <dt>Business problem</dt><dd>Stock approvals pass through several people and orders are delayed.</dd>
+    <dt>Analysis performed</dt><dd>Current-state workflow, bottlenecks and approval chains.</dd>
+    <dt>Deliverables</dt><dd>Future-state workflow and prioritised recommendations.</dd>
+    <dt>Expected business value</dt><dd>Fewer hand-offs and clearer ownership of each approval.</dd></dl></article>
+   <article><span class="tagd">Demonstration project</span><h3>CRM Requirements Analysis</h3><dl>
+    <dt>Business problem</dt><dd>A sales team tracks leads in spreadsheets and wants a CRM.</dd>
+    <dt>Analysis performed</dt><dd>Sales workflow, data fields and reporting needs.</dd>
+    <dt>Deliverables</dt><dd>Requirements specification and vendor-ready checklist.</dd>
+    <dt>Expected business value</dt><dd>A buying decision based on needs rather than feature lists.</dd></dl></article>
+  </div>
+  <p class="sample rv" style="display:flex;gap:12px 36px;flex-wrap:wrap"><a class="tlink" href="assets/Sample-BRD-Template.pdf" download>Download a sample BRD template (PDF) &darr;</a><a class="tlink" href="assets/sample-user-story.pdf" download>Download a sample user story with acceptance criteria (PDF) &darr;</a></p>
+ </div>
+</section>
+
+<section id="about">
+ <div class="in-w ab">
+  <div>
+   <h2 class="rv">Business understanding meets practical technology.</h2>
+   <p class="rv">Code 7 Solutions is a remote, founder-led consultancy for startups, small software agencies and growing businesses. We work on the step that decides whether a project succeeds: knowing exactly what to build, and why.</p>
+   <p class="rv">Every engagement has named deliverables, clear limits and a written scope, so you always know what you are getting.</p>
+  </div>
+  <ul class="vals rv">
+   <li><b>Clarity first</b><span>We settle scope and priorities before development spend begins.</span></li>
+   <li><b>Plain language</b><span>Documents that business owners and developers can both use.</span></li>
+   <li><b>Honest scope</b><span>We say what is outside our expertise rather than overpromise.</span></li>
+   <li><b>Practical outputs</b><span>Backlogs, workflows and requirements, not shelfware.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section id="founder" class="gray">
+ <div class="in-w fnd">
+  <div class="rv">
+   <!-- To use a photo: replace the div below with <img src="assets/founder.jpg" alt="Sankalp Singh Ranaut, founder of Code 7 Solutions" width="340" height="340"> -->
+   <div class="pic" role="img" aria-label="Initials SR, placeholder for founder photo">SR</div>
+  </div>
+  <div class="rv">
+   <h2>Meet the founder</h2>
+   <h3>Sankalp Singh Ranaut</h3>
+   <p class="role">Founder and Business Analyst</p>
+   <p>Sankalp works on the step before development: turning a vague idea or a messy process into clear requirements, priorities and a plan developers can follow. He studied BCA at Himachal Pradesh University and has built business analysis and data portfolio projects across e-commerce, SaaS, HR, retail, marketing, banking and food delivery.</p>
+   <ul class="chips" aria-label="Skills and tools"><li>BRD and FRD</li><li>User stories</li><li>UML</li><li>JIRA and Agile</li><li>SQL</li><li>Power BI</li><li>Excel</li><li>Python</li></ul>
+   <div class="links"><a class="tlink" href="https://linkedin.com/in/sankalp-singh-ranaut" target="_blank" rel="noopener">LinkedIn</a><a class="tlink" href="https://github.com/SankalpSinghRanaut" target="_blank" rel="noopener">GitHub</a><a class="tlink" href="https://sankalpsinghranaut.netlify.app" target="_blank" rel="noopener">Portfolio</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="pricing">
+ <div class="in-w">
+  <div class="head rv"><h2>Pricing</h2><p>Three ways to start, each with a defined scope. Prices are starting points and depend on complexity.</p></div>
+  <div class="pk rv">
+   <article>
+    <h3>Discovery &amp; Clarity Workshop</h3>
+    <div class="pr1">₹7,500</div>
+    <div class="meta">Up to 5 hours of effort. 3–5 working days.</div>
+    <p class="for">For founders who need to clarify a problem before committing to a bigger project.</p>
+    <h4>Included</h4><ul class="in"><li>One workshop of up to 90 minutes</li><li>Review of up to two short documents</li><li>Problem and objectives summary</li><li>Scope boundaries, assumptions and risks</li><li>Recommended next step</li><li>One clarification round</li></ul>
+    <h4>Not included</h4><ul class="out"><li>Detailed user stories</li><li>Wireframes</li><li>Market research</li><li>Development estimate</li></ul>
+    <div class="push"><a class="btn" href="#contact">Book a workshop</a></div>
+   </article>
+   <article class="hot">
+    <h3>MVP Blueprint</h3>
+    <div class="pr1"><small>from </small>₹35,000</div>
+    <div class="meta">About 22 hours of effort. 2–3 weeks.</div>
+    <p class="for">For founders preparing to request development proposals.</p>
+    <h4>Included</h4><ul class="in"><li>One product, up to 2 user roles and 3 workflows</li><li>Prioritised feature backlog</li><li>Up to 15 user stories with acceptance criteria</li><li>Up to 5 low-fidelity screens</li><li>2 workshops and 1 consolidated review round</li><li>Developer handover session</li></ul>
+    <h4>Not included</h4><ul class="out"><li>Coding or development</li><li>Visual UI design</li><li>Hosting or deployment</li><li>Payment or integration-heavy scope (quoted separately)</li></ul>
+    <div class="push"><a class="btn" href="#contact">Plan my MVP</a></div>
+   </article>
+   <article>
+    <h3>Monthly BA Support</h3>
+    <div class="pr1"><small>from </small>₹30,000<small> /month</small></div>
+    <div class="meta">20 reserved hours. One-month trial first.</div>
+    <p class="for">For small software agencies and teams without a dedicated Business Analyst.</p>
+    <h4>Included</h4><ul class="in"><li>Requirements and backlog work</li><li>Stakeholder and developer coordination</li><li>Reply within one business day</li><li>Agreed working days and meeting windows</li><li>Larger plans: 40 hours (₹60,000) or 60 hours (₹90,000)</li></ul>
+    <h4>Not included</h4><ul class="out"><li>Unlimited or 24/7 availability</li><li>Responsibility for developer output or deadlines</li><li>Roll-over of unused hours</li></ul>
+    <div class="push"><a class="btn" href="#contact">Discuss support</a></div>
+   </article>
+  </div>
+  <p class="fine rv" style="margin-top:14px">Also available: Detailed Requirements Sprint from ₹65,000, Process Improvement Review from ₹30,000 and Project Clarity Review from ₹22,500. Applicable taxes and approved expenses are additional.</p>
+  <div class="nope rv"><h3>What we don't do</h3><ul><li>Write code or build software</li><li>Visual UI or UX design</li><li>Hosting or deployment</li><li>Legal, regulatory or cybersecurity assurance</li></ul></div>
+ </div>
+</section>
+
+<section id="faq" class="gray">
+ <div class="in-w">
+  <div class="head rv"><h2>Common questions</h2></div>
+  <div class="faq rv"><details><summary>What services does Code 7 Solutions provide?</summary><p>Business analysis, MVP planning, requirements documentation, process improvement, project review and developer coordination for startups and software teams.</p></details><details><summary>Who can work with Code 7 Solutions?</summary><p>Founders preparing to hire developers, small software agencies without a dedicated Business Analyst, and businesses planning a CRM or internal system.</p></details><details><summary>Do you work with early-stage startups?</summary><p>Yes. Most founders start with the ₹7,500 Discovery &amp; Clarity Workshop, which settles the problem and scope before any larger commitment.</p></details><details><summary>Can I hire a Business Analyst part-time?</summary><p>Yes. Monthly BA Support starts at 20 reserved hours per month, with a one-month trial before a longer agreement.</p></details><details><summary>How does your engagement process work?</summary><p>A free 20-minute call, a written proposal with scope and price, the analysis work, one consolidated round of your review comments, then a handover session.</p></details><details><summary>What are your pricing models?</summary><p>Fixed price for defined deliverables, a monthly retainer for ongoing support, and hourly for small additions. Applicable taxes and approved expenses are additional.</p></details><details><summary>Do you provide remote consulting?</summary><p>Yes. All work is delivered remotely from India using video calls, shared documents and your project tools.</p></details><details><summary>Do you provide software development?</summary><p>No. We write the requirements and coordinate with your developers, but we do not write code, design interfaces or host software.</p></details></div>
+ </div>
+</section>
+
+<section id="contact" class="cta-s">
+ <div class="in-w cols">
+  <div>
+   <h2 class="rv">Let's discuss your business problem.</h2>
+   <p class="rv">Tell us about your business challenge. We'll review your requirements and discuss the next steps. We reply within one business day.</p>
+   <p class="rv">Email <a class="mail" href="mailto:code7solutions.business@gmail.com">code7solutions.business@gmail.com</a></p>
+   <p class="rv">Follow us on <a class="mail" href="https://www.linkedin.com/company/code-7-solutions" target="_blank" rel="noopener">LinkedIn</a> and <a class="mail" href="https://www.instagram.com/code7solutions" target="_blank" rel="noopener">Instagram</a></p>
+   <ul class="anch rv" aria-label="Starting prices"><li>Discovery workshop <b>₹7,500</b></li><li>MVP Blueprint <b>from ₹35,000</b></li><li>Monthly BA support <b>from ₹30,000/month</b></li></ul>
+  </div>
+  <form id="cf" class="rv" novalidate>
+   <div><label for="n">Full name</label><input id="n" name="name" autocomplete="name" maxlength="100" required></div>
+   <div><label for="e">Business email</label><input id="e" name="email" type="email" autocomplete="email" maxlength="120" required></div>
+   <div><label for="c">Company name <span class="opt">(optional)</span></label><input id="c" name="company" autocomplete="organization" maxlength="120"></div>
+   <div><label for="o">Service required</label><select id="o" name="service" required><option>MVP planning</option><option>Requirements and BA support</option><option>Process improvement</option><option>Project review</option><option>Not sure yet</option></select></div>
+   <div class="two">
+    <div><label for="b">Budget range <span class="opt">(optional)</span></label><select id="b" name="budget"><option value="">Prefer not to say</option><option>Under ₹10,000</option><option>₹10,000 to ₹35,000</option><option>₹35,000 to ₹75,000</option><option>₹75,000 or more</option><option>Monthly retainer</option></select></div>
+    <div><label for="t">Timeline <span class="opt">(optional)</span></label><select id="t" name="timeline"><option value="">Flexible</option><option>Within 2 weeks</option><option>Within a month</option><option>1 to 3 months</option></select></div>
+   </div>
+   <div><label for="m">Project description</label><textarea id="m" name="message" placeholder="What are you trying to build or fix?" maxlength="3000" required></textarea></div>
+   <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+   <button class="btn" type="submit">Start a conversation</button>
+   <p class="consent">Your details are sent through FormSubmit to our inbox and used only to reply to you. See our <a href="privacy.html">privacy policy</a>.</p>
+   <p id="st" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="in-w">
+  <a class="brand" href="#home"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAWfmNhQlgAABZ+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFlhqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOmNhZTg5YjRkLWY0YTYtNDA2OS05Yjk5LWZhNTNlNDFiMTcyMgAAAAOTanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuGp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNoyiwGII6D2QB5S/40wEmMCAAAAGxjYm9yo2lkYzpmb3JtYXRpaW1hZ2UvcG5namluc3RhbmNlSUR4LHhtcDppaWQ6ZTQxYTA1ZmMtYjY0OS00MmRiLThiY2QtYjQ4Nzc5ZTkzMzJhbHJlbGF0aW9uc2hpcGhwYXJlbnRPZgAAAeJqdW1iAAAAQWp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuYWN0aW9ucy52MgAAAAAYYzJzaNc5J1qpswa7kbT6ZaiLIRAAAAGZY2JvcqJnYWN0aW9uc4KiZmFjdGlvbmtjMnBhLm9wZW5lZGpwYXJhbWV0ZXJzoWtpbmdyZWRpZW50c4GiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYIPI/aXKgo0J87hicKbYFhN0dN5MhmlNR7MlU/K5yMVDQpGZhY3Rpb254HWNvbS5hbnRocm9waWMuY2xhdWRlLnByb3ZpZGVkanBhcmFtZXRlcnOheB9jb20uYW50aHJvcGljLm9yaWdpbi1jb25maWRlbmNlZ3Vua25vd25rZGVzY3JpcHRpb254ZkNsYXVkZSBwcm92aWRlZCB0aGlzIGZpbGUgYXQgdGhlIHJlcXVlc3Qgb2YgYSB1c2VyIGFuZCBtYXkgaGF2ZSBjcmVhdGVkIG9yIG1vZGlmaWVkIHRoZSBmaWxlIGNvbnRlbnRzLm1zb2Z0d2FyZUFnZW50oWRuYW1lZkNsYXVkZXJhbGxBY3Rpb25zSW5jbHVkZWT1AAAAyGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2iKOHTq2B3oOfHqGsMVRF96AAAAgGNib3KlY2FsZ2ZzaGEyNTZjcGFkTQAAAAAAAAAAAAAAAABkaGFzaFgg52Zr/O6FgI91U+abttAmYJ9gtp3bvdLc1WuC5+qzdJRkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQYIWZsZW5ndGgZFooAAAI+anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAg9jYm9ypWNhbGdmc2hhMjU2aXNpZ25hdHVyZXhNc2VsZiNqdW1iZj0vYzJwYS91cm46YzJwYTpjYWU4OWI0ZC1mNGE2LTQwNjktOWI5OS1mYTUzZTQxYjE3MjIvYzJwYS5zaWduYXR1cmVqaW5zdGFuY2VJRHgseG1wOmlpZDpjMjMwMjIwYy00NWYzLTQ1NzEtYjljMC03YzQ0ZGRiYmQ0MzZyY3JlYXRlZF9hc3NlcnRpb25zg6JjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8j9pcqCjQnzuGJwptgWE3R03kyGaU1HsyVT8rnIxUNCiY3VybHgqc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5hY3Rpb25zLnYyZGhhc2hYIKokMgT+IuQdmc/eZjWyfGguHdSJ129WCO+9/jQSDvEuomN1cmx4KXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaGFzaC5kYXRhZGhhc2hYIH81TZY6/F4sY9WEZ62EJ4ZV8eqq7pz41xOh2/wINfZ/dGNsYWltX2dlbmVyYXRvcl9pbmZvo2RuYW1lb0FudGhyb3BpYyBGaWxlc2d2ZXJzaW9uZTEuMC4wa3NwZWNWZXJzaW9uZTIuNC4wAAAQOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAQCGNib3LShFkCEqIBJhghWQIKMIICBjCCAY2gAwIBAgIUQOWgCu7COdC+uIP6BkIFPWdVEwAwCgYIKoZIzj0EAwMwSTEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxLjAsBgNVBAMTJUFudGhyb3BpYyBDb250ZW50IENyZWRlbnRpYWxzIFJvb3QgQ0EwHhcNMjYwODA3MTg0MzU2WhcNMjgwODA2MTk0MzU2WjBEMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEpMCcGA1UEAxMgQW50aHJvcGljIENsYXVkZSBDb250ZW50IFNpZ25pbmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASYegpry1AYBRTVNL1CpTlbROnY3dey+UrsF9C3phYrATN3ZHf93Mo8RQN0KOUuOn19P4oWNFWe5n2/She9N7eTo1gwVjAOBgNVHQ8BAf8EBAMCB4AwFQYDVR0lBA4wDAYKKwYBBAGD6F4CATAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFM5R4gSBTmRbI/jjxM+aPpzB11zCMAoGCCqGSM49BAMDA2cAMGQCMDFzHRSeAXrSy1WOzkbhPZ6Km2wGTmZ/2gK18k8BQGXyqz88Rdrz6CTX9flAnYNVxgIwcF9c3fVhqmJKpi+UhasNUMko69cyX6STPfta3Q8EjyzDjzoyrol46FP6VFHhvUcJoWNwYWRZDZ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2WED3xxqjWdWT/k3VfM6pab23L9OLssdDEEwJwJKk7ukutLkZUJUCUnP23K77yQS5/gbRCkJWudgVkEuMFX0PBc7g13L1eAAADElJREFUeNrtm3uQVNWdx7+/c+6ju+/t7mEaGIZxEEO0WBMTpXDdVXyxFQEBxwclUqyJC4a4mtratbasWBqTqjwqlaRSxhjj5o0SEDOirgmoiIqK5SMIIT7YKDjBBQbm3Y97+/a95/zyRw+vmWEGksHhcU/NXz2nu8/5nN/5/b6/3+828ZbTEY/DDxEjiAHFgGJAMaAYUAwoBhQDikcMKAYUA4oBxYBiQDGgGFA8YkAxoBhQDCgGFAM6GYYxjJ+l1LE5Qwk6GQARZFYck62UNPSJDIgZZFJnR3T73R1hyERgHs4lfvf2UQ0NBleY6AQFBJBA0eelTxaPxRLvvDnbcDo4wIkKqNdTENwUlYPhtyBDAHwiX7H9I1KIFIYd0MjBicN8DOjkB0Q0wgswhncz1b+jVQmD/1frkwIQA5WQmYfNQwuCZjSMlY3jDYQ8UqZkDMtOEHJdrXxjef1RnbbSMDO0orn4/aV5KaAOfa8Q0ApfuMrNjJdRhzbkCW1BDMuiKVPso/9+uu2ujoHyFigN26RFVzvwWdBJ4IMYusQM0BEoFwIiBZml59aUXtsSiH7mIyUihZnTkpPOtlWPlvIkAAQIcXRfLIh+tLIwYKjSDAC3Xu+eomFea4gUvbcleGZDmahvnUQKaI1PTTKnT0tycSTNZ+QAMWDTA48WooilGFj7fPE618iIY1Rj+ruumDrGuoMZZKJjR7R8dUkIMB9yxYigNdKOmD/TUQX9Maynj/EODUi6hGNaw1OMWvnzn3d09ujD6cbF17jjzrHRqZD4OAMYw+MhADHwuzVeUOEhghGD/9Y8gBlkoHmtV5eTVXvpc7+YkasRv32kwGU+4Pj57z61oT7BtmjOpUkaDJBEoUdv2xFdOzuly1z1poYEM5SGFL2rVxqGBBEiBQKEOICymhn0zjw0rvdZ69qf1hmSBsLHAIIQ5bKONARBawgBwyClEKkBfNbBBAxBoN5rywylmaoxQcKQpBQr1btgZuyXV1pDJGnVai9f1NmsgBrEghj1Y+SEiSaKjBTBJvgagpAgFDUiwAAcAU9DAa5AyPAZZpUvQQImoaihAAMg9K5CMfq4Wz1QGsaAFBDQbWp0vYGMQFHDEQjY69apFCErUOLe0ML72POBkBOVtNKwLSqXOWETEoQIcAgee3mdcgmuQIlhApIQcO/RMZCg+jGy/4oG8EFhxOwxGdj258q3H+xZv7GcStD8Wc5/L8paCSoX+Ts/6Hj4dyXP5+kXJL5+W81Zk81//Y+2d7eFRU+nHdE0PXX7ooyhMfu2ve1dyitzJcK3vpxdeENG5bUcNGyygOfpZY8XExnR3abO/4x90cXJjW+WN79dydXJnk6Vq5Fz5jrr13mjMuKcKfaelui1LUHTLEd5LC1atbrkJqm7oN/+IJz6WdsEpMCMK52XXvQ/aAlzY2Rnu5ow3viXK52fPdh92jhj1kyHPf3RzuiP/1eZ0+QGgT6iKKaZyaZdO8LpN7XuaFVTP2115/Xd93U/t8F/aln9Df+59/cv+VMmW5MmyBWrSy+8UX6zuf697eGmrZW5lyV37I6+9uPuZzb4q+4d8+rmwDBwzRVOVOG60ZI0D57rKw3piGfXFs+eZF4yy8lvD194K3jvncrLb5a/uDDj2ASBlU8U1z/vRQrdBSaTKiHvaVckAYAEdu6N/v36DDPaewpN17jvv1XevDV854/B23+u3LwwYwlEwK9XFDa+6qcd8dSL/oVTE5mc9ANu61Ik6Uh1kNaAQ/cvy+9oVffeMerNZ07b+lTDnTdnGhvNZcvyv3/JX3ytu3FNw9rm+pXfG9Parr7/s55RGZFxxf/+T93m5xvvuSX76uZg6ZOlXI04d7L90I/HLr9v7OcuTcFjKYb2o2lXtOyMgk6VGSubrnVfec2/fobjpEj5jDLPn+Nu2xH1FLRtARpEMM0DG7NMqoRcjTDaZ61BhI1bghvnuBZB+Wxo3DjX2fSnim3RvCtSq9aUyCIApkFHIRSJgBB/eLciCAtnO1GXYo1v35V7aMW4vd1aCnx+rhNFCFujpsuTCZte/1Ol6DGAng4VlfTn57pC4NXNQSpJGzaVExM/dD7d8v4HIRI0eK4vBbikL78wkXLEL1cWlj1WbG8JIWhUWnCZpYTSYIG0Q21dav+W9nuNqt/db6RCwJDUU9RE5KaIKywluMJ2gmwLf9kVTT3bqsvJP7zsj8qIUB2NUGQGJEZlBAideT36TAset7aE3keRKaA0PmpVRkbAxJ4PQ6VQmxX5omZG1hWokXs7y8yozVIlxOnjja8syULxuJxENHRNhxiGpHnXuGGPfuvtoHlNCQw/4GRaqDJXD6/gccYVYchK9wY4ACpig4jokHCpNDsJ8nwOIzYtUhFIAgrlANm06OjWs2akHlyal4adtOlwokYcztQXzHK0xuJ7Ol5Z7z+5unjuvN3nz915yQWJhEV3/KBrzeOFNzaWF93TEUb8b01OwiZm3vJ+uO7p0i3f6GDGgllOOeDTxsovLUwvmZdO2oAaQjdpDaRo3cv+O5sCMycvmJYUhDMazVXrPNgkHZI5sW69X+OKcaOlaZJMUeN4o71LaZ/tOsPL62KJExkRKa6aqtJI2HTmRPPRZzzKCOmQqBGPrfUmNhgZR4QRk0mzL009/FTxoKB4JEpaEud10wznjsXBd3+Rv3jBbgBJmx74au1F01O//GZu8T0dV96ytzr5ywvS865O331/T9Hjz163q2rbP7yz9pKpib2dak+Hok+2ALj/ztpbv5SNOoeoe+kQkz5hNq8pbe9QbTujhjpjxszU6tWlXzycr2sw8l2qXOYbF6RfeM5b93r5wz3qtHp50T8mf/hQvnGStW1rcMW0JAxiRtIm1rAMBBW++PJk62PFpcvyuXFG1x4lJT53RWr5yoJlERf1hLPMyWdYbV2KDeKBjfrgH/VK9HTrpzeU589zUWa41PJu5bUtgWnQZecnchMN5DXSor0lWve6XyzxP51rf+o8GwGvfcFv71ZEyLpiyj9YdWda3KmeWOf5AWsGM/75M/YnzzIP6I4BjoVAgAYSBE+37IhqsqKm3kCZ4VDQpna1qawrahsNVBgB72lXkYKToJpGo9Sq9rSphnHSzkn4DAJChkXQgGKYhCSVdqu9XSqXFZkGAz6jwjAI1ZakBPtMGfFIc2HmhcmamkOEYl9A+R79qydK8+aktA8GOymRtIgBz9d+wFKSUpy0KZUURAgqXCxpImTSoiqLtUY50F6ZpaSsK0T1aQZGELFt0CBKv6ugq0FHa5aCbJuU4qDCRKQ1WyZZJkW9r0AQWSZApDUHAVsWmQZVQg4jJiICSKD6aQRohtZsW2QaFEZcqTAJqibJB8tCstC82rupyRlUSSu4rpjYIDe8Xq76C617a1dCHCTM93UaiHrTX6UOUrP7ZkZqn8u3aNfO6CcrC/0vOu2Lm3fclKmtlXqfI68ufb/P4n3vPPAKH5K79ekR9c+6+s/pH5pOr5dpR/RR/EZ/p9002xm2di8BEZCTd9/Vvv3/o8PNuuAca8miLCKMcJ+ZMHQ2D0AVGUdWWj7CxL3rveCBRwrV69Yn2ZESYYT/ujHDjDCvDTkyhPZv9sjqQcNXZYwUZEas+E2hK6+l7FtaFQJhhMZxcu70FDxtGiPfR/24S65SIuzRD1S9Dw/UUAO+cJWbGiNVeDzSObaAIgVyxdMvels/DIUYoDCmNBIWLbraHdnO14gBEgQovm/5wI0dKcCMKy9JnjHZUj4LcYoBUhrk0Oa3guffGKCxc1DnKz3CD0iNmAUxyKT7HylUK7D9zUdrnHOmedmFCS6NcOdrBABphkzQ7u3ho896VV8zQFwFlsxLy/TId75GApAGUvSrx4uFkq76mr7uWWFURtwwK4USS3GKAWKGNOG3q582F2mfr+mvs+bPdEZPMFXARKcYIKVBrnj8We8vu6P+0b06QQgsuc5FyDi+6WB4n+7Yr48R8k8eLRgGSeprIFJSpHjaefZ559n6uL9fww9IKciMWPN06ZVNAYBoAPXIAG6dn4ZJmvn4f8h2mAGRACJOu+K+r9QaxsBtZdPAVZelcHxH98MUzIZJASFJqJbB6TATCvo414fH0AeBoD3WJR48iSWcsoCqRUWcJCP+KUIMKAYUA4oBxYBiQDGgGFA8YkAxoBhQDCgGFAOKAcWA4hEDigHFgGJAMaATY/wVhqTKIUkcM5sAAAAASUVORK5CYII=" alt="" width="40" height="40">CODE 7 SOLUTIONS</a>
+  <ul class="sep"><li><a href="#services">Services</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.linkedin.com/company/code-7-solutions" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/code7solutions" target="_blank" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy policy</a></li></ul>
+  <span><a href="mailto:code7solutions.business@gmail.com">code7solutions.business@gmail.com</a><br>© <span id="yr"></span> Code 7 Solutions</span>
+ </div>
+</footer>
+
+<script>
+(function(){
+ document.documentElement.classList.add('js');
+ document.getElementById('yr').textContent=new Date().getFullYear();
+ /* hero line-art: contour waves, dot grid, yellow shapes */
+ var s='<defs><pattern id="dg" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.2" fill="#171717"/></pattern></defs>';
+ s+='<rect x="520" y="150" width="300" height="150" fill="url(#dg)"/>';
+ s+='<circle cx="1090" cy="95" r="140" fill="#FFC928"/><circle cx="930" cy="330" r="66" fill="#FFC928"/>';
+ s+='<circle cx="842" cy="38" r="26" fill="none" stroke="#FFC928" stroke-width="9"/><circle cx="1290" cy="50" r="50" fill="none" stroke="#FFC928" stroke-width="18"/>';
+ s+='<g fill="#FFC928"><rect x="250" y="300" width="180" height="15"/><rect x="330" y="342" width="270" height="15"/><rect x="225" y="385" width="270" height="15"/></g>';
+ s+='<g stroke="#171717" stroke-width="2" fill="none">';
+ for(var r=30;r<=200;r+=11)s+='<circle cx="0" cy="0" r="'+r+'"/>';
+ [[40,440,330,130],[110,440,400,170],[200,440,490,230],[300,440,520,290]].forEach(function(l){s+='<line x1="'+l[0]+'" y1="'+l[1]+'" x2="'+l[2]+'" y2="'+l[3]+'"/>'});
+ s+='</g><g stroke="#171717" stroke-width="1" fill="none" opacity=".9">';
+ for(var i=0;i<38;i++){
+  var d='';
+  for(var x=880;x<=1440;x+=10){
+   var e=Math.exp(-Math.pow((x-1200)/200,2));
+   var y=30+i*11+e*(30+i*1.1)*Math.sin(x/38+i*.22)-e*50+(x-880)*.03;
+   d+=(x===880?'M':'L')+x+' '+y.toFixed(1);
+  }
+  s+='<path d="'+d+'"/>';
+ }
+ s+='</g><g stroke="#171717" stroke-width="2">';
+ [[1020,120],[985,200],[970,230],[1060,200],[1250,60],[1280,70],[310,240],[290,270],[420,260],[620,330],[680,290],[740,345]].forEach(function(p){s+='<path d="M'+(p[0]-7)+' '+p[1]+'h14M'+p[0]+' '+(p[1]-7)+'v14"/>'});
+ s+='</g>';
+ document.getElementById('art').innerHTML=s;
+ var b=document.querySelector('.burger'),m=document.getElementById('menu');
+ b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+ m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded',false)}});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open')){m.classList.remove('open');b.setAttribute('aria-expanded',false);b.focus()}});
+ var els=document.querySelectorAll('.rv,#proc');
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+ }else{els.forEach(function(e){e.classList.add('in')})}
+ var f=document.getElementById('cf'),st=document.getElementById('st'),X=f.elements;
+ var say=function(msg,ok){st.textContent=msg;st.style.color=ok?'#FFC928':'#ffb4a8'};
+ var post=function(url,data){return fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})};
+ /* 1) our own /api/contact (Gmail via Vercel), 2) FormSubmit as backup, 3) the visitor's email app */
+ async function send(d){
+  try{
+   var r=await post('/api/contact',d);
+   if(r.ok)return true;
+   if(r.status===400){var j=await r.json().catch(function(){return {}});throw {user:j.message||'Please check the form and try again.'}}
+  }catch(e){if(e&&e.user)throw e}
+  try{
+   var fs={name:d.name,email:d.email,company:d.company,service:d.service,budget:d.budget,timeline:d.timeline,message:d.message,_subject:'New enquiry from Code 7 Solutions website',_replyto:d.email,_template:'table',_captcha:'false'};
+   var r2=await post('https://formsubmit.co/ajax/code7solutions.business@gmail.com',fs),j2=await r2.json();
+   if(j2&&(j2.success===true||j2.success==='true'))return true;
+  }catch(e){}
+  return false;
+ }
+ f.addEventListener('submit',async function(e){
+  e.preventDefault();
+  var v=function(k){return X[k].value.trim()},btn=f.querySelector('button');
+  ['name','email','message'].forEach(function(k){X[k].removeAttribute('aria-invalid')});
+  var bad=['name','email','message'].filter(function(k){return k==='email'?!/^\S+@\S+\.\S+$/.test(v(k)):!v(k)});
+  if(bad.length){bad.forEach(function(k){X[k].setAttribute('aria-invalid','true')});X[bad[0]].focus();say('Please add your name, a valid email and a short description of your project.');return}
+  if(X['_honey'].value)return;
+  btn.disabled=true;btn.textContent='Sending...';say('');
+  var d={name:v('name'),email:v('email'),company:v('company')||'-',service:v('service'),budget:v('budget')||'-',timeline:v('timeline')||'-',message:v('message'),_honey:''};
+  try{
+   var ok=await send(d);
+   if(ok){f.reset();say('Thank you. Your enquiry has been sent and we will reply within one business day.',true);if(window.va)va('event',{name:'enquiry_submitted'})}
+   else{
+    var body='Name: '+d.name+'\nEmail: '+d.email+'\nCompany: '+d.company+'\nService: '+d.service+'\nBudget: '+d.budget+'\nTimeline: '+d.timeline+'\n\n'+d.message;
+    window.location.href='mailto:code7solutions.business@gmail.com?subject='+encodeURIComponent('Enquiry: '+d.service)+'&body='+encodeURIComponent(body);
+    say('We could not send it from the page. Your email app should open with the enquiry ready to send, or write to code7solutions.business@gmail.com.');
+   }
+  }catch(err){say(err&&err.user?err.user:'Something went wrong. Please email code7solutions.business@gmail.com.')}
+  btn.disabled=false;btn.textContent='Start a conversation';
+ });
+ })();
+</script>
+</body>
+</html>
