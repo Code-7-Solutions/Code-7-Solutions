@@ -490,7 +490,7 @@ input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#ff8f7e}
  }else{els.forEach(function(e){e.classList.add('in')})}
  var f=document.getElementById('cf'),st=document.getElementById('st'),X=f.elements;
  /* ====== EMAIL SETUP: paste your free Web3Forms access key between the quotes (see top of file) ====== */
- var WEB3FORMS_KEY='';
+ var WEB3FORMS_KEY='fa97dad2-f177-429c-a20e-e83fbab07967';
  var say=function(msg,ok){st.textContent=msg;st.style.color=ok?'#FFC928':'#ffb4a8'};
  var post=function(url,data){return fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}).then(function(r){return r.json()})};
  async function send(d){
