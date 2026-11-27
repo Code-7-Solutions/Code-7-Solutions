@@ -1,9 +1,0 @@
-{
-  "name": "code7-website",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Code 7 Solutions website",
-  "dependencies": {
-    "nodemailer": "^6.9.16"
-  }
-}
