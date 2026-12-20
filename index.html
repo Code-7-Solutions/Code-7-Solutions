@@ -237,6 +237,18 @@ input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#ff8f7e}
 .pv p,.pv li{font-size:1rem;color:#333;margin-top:8px}
 .pv ul{padding-left:22px}
 .pv a{text-decoration-color:var(--y);text-decoration-thickness:3px;text-underline-offset:3px}
+.eco-mid{background:#F8F9FA;border-top:3px solid #FFC900;padding:72px 0;color:#171C24}
+.eco-mid .in{max-width:1440px;margin:0 auto;padding:0 clamp(20px,5vw,72px)}
+.eco-mid .ey{font-size:.78rem;font-weight:700;letter-spacing:.14em;margin:0 0 8px;color:#171717}
+.eco-mid h2{margin:0 0 10px;font-size:clamp(1.6rem,3.2vw,2.2rem);color:#171717}
+.eco-mid .sub{margin:0 0 26px;color:#444;max-width:70ch}
+.eco-mid .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.eco-mid .card{display:flex;flex-direction:column;gap:.6rem;padding:24px;background:#fff;border:1px solid #DCE4EC;border-radius:12px;color:inherit;text-decoration:none}
+.eco-mid .card strong{font-size:1.2rem;color:#171717}
+.eco-mid .card span{color:#444;font-size:.95rem}
+.eco-mid .card em{font-style:normal;font-weight:700;color:#2160A5}
+.eco-mid .card:hover,.eco-mid .card:focus-visible{border-color:#2160A5;outline:2px solid #2160A5;outline-offset:2px}
+@media(max-width:700px){.eco-mid .grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -247,7 +259,7 @@ input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#ff8f7e}
   <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav aria-label="Main"><ul id="menu">
    <li><a href="#services">Services</a></li><li><a href="#process">Our process</a></li><li><a href="#work">Case studies</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
-   <li><a class="tlink" href="#contact">Let's talk &rarr;</a></li>
+   <li><a href="our-ecosystem.html">Our Ecosystem</a></li><li><a class="tlink" href="#contact">Let's talk &rarr;</a></li>
   </ul></nav>
  </div>
 </header>
@@ -362,6 +374,15 @@ input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#ff8f7e}
  </div>
 </section>
 
+<section class="eco-mid" id="ecosystem" aria-labelledby="eco-mid-title"><div class="in">
+<p class="ey">OUR ECOSYSTEM</p>
+<h2 id="eco-mid-title">Two specialist brands. One shared vision.</h2>
+<p class="sub">Code 7 Solutions is part of a connected ecosystem with The 360 Analyst. We help founders, SMEs and software teams clarify requirements before development. The 360 Analyst publishes learning resources in Business Analysis, Data Analytics and Project Management. The brands are distinct, with separate websites and offerings.</p>
+<div class="grid">
+<a class="card" href="https://the-360-analyst.github.io/?utm_source=code7solutions&amp;utm_medium=referral&amp;utm_campaign=ecosystem"><strong>The 360 Analyst</strong><span>Learning resources in Business Analysis, Data Analytics and Project Management.</span><em>Explore &rarr;</em></a>
+<a class="card" href="our-ecosystem.html"><strong>Learn about our ecosystem</strong><span>How the two brands connect, and where each one fits.</span><em>Read more &rarr;</em></a>
+</div>
+</div></section>
 <section id="pricing">
  <div class="in-w">
   <div class="head rv"><h2>Business analysis pricing for startups</h2><p>Three ways to start, each with a defined scope. Prices are starting points and depend on complexity.</p></div>
